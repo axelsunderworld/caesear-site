@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Caesear",
+  "short_name": "Caesear",
+  "description": "The whole Caesear restaurant suite in one app: DASH, BYLL, SERV, MSTR, APEX, PNTY, GOUT and AGUS, sharing one database. Works offline; data stays on this device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0b0b0b",
+  "background_color": "#0b0b0b",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
